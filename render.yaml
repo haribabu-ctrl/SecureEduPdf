@@ -1,0 +1,44 @@
+services:
+  - type: web
+    name: secure-edu-backend
+    runtime: node
+    plan: free
+    buildCommand: cd backend && npm install
+    startCommand: cd backend && node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: MONGO_URI
+        generateValue: false
+      - key: JWT_SECRET
+        generateValue: false
+      - key: EMAIL_HOST
+        value: smtp.gmail.com
+      - key: EMAIL_PORT
+        value: "587"
+      - key: EMAIL_USER
+        generateValue: false
+      - key: EMAIL_PASS
+        generateValue: false
+      - key: TWILIO_ACCOUNT_SID
+        generateValue: false
+      - key: TWILIO_AUTH_TOKEN
+        generateValue: false
+      - key: TWILIO_PHONE_NUMBER
+        generateValue: false
+      - key: AI_SERVICE_URL
+        generateValue: false
+      - key: ALLOWED_ORIGINS
+        generateValue: false
+
+  - type: web
+    name: secure-edu-ai-service
+    runtime: node
+    plan: free
+    buildCommand: cd ai-service && npm install
+    startCommand: cd ai-service && node server.js
+    envVars:
+      - key: PORT
+        value: 3001

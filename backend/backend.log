@@ -1,0 +1,25 @@
+◇ injected env (10) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+Environment variables loaded
+MONGO_URI: mongodb://localhost:27017/secure_edu_platform
+PORT: 5000
+Server running on port 5000
+MongoDB Connected ✅
+
+==================================================
+📨 [OTP Fallback Development Log]
+To:      
+OTP:     884897
+Reason:  SMTP variables (EMAIL_HOST, EMAIL_PORT, EMAIL_USER, EMAIL_PASS) not fully set in .env.
+==================================================
+
+📨 Registration Email OTP initiated for 
+[0mPOST /api/auth/user/register [32m200[0m 189.871 ms - 305[0m
+[0mPOST /api/otp/email/verify [33m400[0m 1.049 ms - 40[0m
+[0mPOST /api/otp/email/verify [33m400[0m 0.909 ms - 40[0m
+[0mPOST /api/otp/email/verify [33m400[0m 0.442 ms - 40[0m
+[0mPOST /api/auth/admin/register [31m500[0m 118.053 ms - 137[0m
+[0mPOST /api/auth/admin/register [31m500[0m 86.584 ms - 137[0m
+[0mPOST /api/auth/login [33m400[0m 12.172 ms - 79[0m
+[0mPOST /api/auth/login [33m400[0m 4.555 ms - 79[0m
+[0mPOST /api/auth/user/register [33m400[0m 3.383 ms - 33[0m
+[0mPOST /api/otp/email/verify [33m400[0m 0.204 ms - 40[0m
